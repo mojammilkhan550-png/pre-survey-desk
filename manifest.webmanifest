@@ -1,0 +1,9 @@
+{
+  "name": "Pre-Survey Desk",
+  "short_name": "Survey Desk",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#155eef",
+  "description": "Private participant record review tool"
+}

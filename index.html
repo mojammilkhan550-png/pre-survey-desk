@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#155eef"><link rel="manifest" href="manifest.webmanifest">
+<title>Pre-Survey Desk</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand">PS</div><div><h1>Pre-Survey Desk</h1><p>Participant records • private on this device</p></div></header>
+<main>
+<section class="panel">
+<h2>1. Import participant list</h2>
+<p class="muted">Upload an Excel (.xlsx) or CSV file containing real participant details.</p>
+<input id="fileInput" type="file" accept=".xlsx,.xls,.csv">
+<div id="importStatus" class="status" aria-live="polite">No file imported yet.</div>
+</section>
+<section class="panel">
+<h2>2. Review records</h2>
+<div class="stats"><div><b id="total">0</b><span>Total</span></div><div><b id="reviewed">0</b><span>Reviewed</span></div><div><b id="remaining">0</b><span>Remaining</span></div></div>
+<div class="toolbar"><button id="prevBtn" class="secondary">← Previous</button><span id="position">0 / 0</span><button id="nextBtn">Next →</button></div>
+<div id="record" class="record empty">Import a file to view participant records.</div>
+<div class="actions"><button id="markBtn" disabled>Mark reviewed</button><button id="copyBtn" class="secondary" disabled>Copy details</button></div>
+<div class="toolbar bottom"><button id="exportBtn" class="secondary" disabled>Export review status</button><button id="clearBtn" class="danger">Clear device data</button></div>
+</section>
+<section class="note"><b>Important:</b> This app only organizes and reviews genuine participant information. It does not submit forms, create responses, or automate Google Forms. Check each participant's consent and answers before submitting through the official form.</section>
+</main>
+<footer>Works on Android and Chromebook. Data stays in this browser unless you export it.</footer>
+<script src="xlsx.full.min.js"></script><script src="app.js"></script>
+</body></html>
