@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pre-Survey Desk</title>
+  <style>
+    body {
+      width: 320px;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+    }
+    h2 { color: #2346a0; }
+    select, button {
+      width: 100%;
+      padding: 11px;
+      margin-top: 12px;
+      border-radius: 7px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #2456d6;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    #status { font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h2>Pre-Survey Desk</h2>
+  <p>Select participant</p>
+
+  <select id="participant">
+    <option value="">Choose participant</option>
+  </select>
+
+  <button id="fill">Autofill Form</button>
+  <p id="status">Ready</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
