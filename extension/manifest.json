@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "Pre-Survey Desk Autofill",
+  "version": "1.0.0",
+  "description": "Fill web forms using saved participant records.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://docs.google.com/forms/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/forms/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
